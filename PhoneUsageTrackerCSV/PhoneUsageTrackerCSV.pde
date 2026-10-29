@@ -9,6 +9,10 @@ void setup() {
 
   phoneData = loadTable("phone_usage.csv", "header");
 
+  println("Displayed observations: " +
+    min(maxVisible, phoneData.getRowCount()));
+
+
   textAlign(CENTER);
 }
 
@@ -27,7 +31,7 @@ void draw() {
   fill(255);
   textSize(13);
   text("Hover over a circle to see its details",
-       width / 2, 88);
+    width / 2, 88);
 
   // Draw observations
   int total = min(maxVisible, phoneData.getRowCount());
@@ -90,9 +94,10 @@ void drawObservation(int i) {
     fill(255);
     textSize(13);
 
+
     text(app + " | " + minutes + " min | " +
-         date + " | " + time,
-         width / 2, 88);
+      date + " | " + time + " | " + purpose,
+      width / 2, 88);
   }
 }
 
