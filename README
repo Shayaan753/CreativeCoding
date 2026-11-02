@@ -1,8 +1,37 @@
-# Creative Coding — Dear Data 100
+Dear Data 100 — Phone Usage Tracker
 
-This repository contains my Creative Coding university project.
+My Dear Data 100 project explores my phone usage habits by recording when I use different applications, how long I use them and the purpose of each session.
 
-I will use this repository to track my progress,
-save my sketches, and document my development.
+I am using Processing to create an interactive data visualisation.
 
-This project is part of my Creative Coding module.
+Each observation records:
+
+- Date
+- Time
+- App names
+- Duration in minutes
+- Purpose: Entertainment, Communication or Education
+
+I recorded observations in a notebook and organised the data into a CSV file.
+
+My Week 5 visualisation currently displays 30 observations. My target for the final assessment is to visualise at least 100 observations.
+
+Each circle represents one phone usage observation.
+
+- Circle size represents duration in minutes.
+- Orange represents Entertainment.
+- Blue represents Communication.
+- Green represents Education.
+- Hovering over a circle reveals further details, including the app, date, time, duration and purpose.
+
+The project uses:
+
+- "loadTable()" to read observations from a CSV file.
+- "for" loops to draw multiple observations.
+- Conditional statements to determine category colours.
+- Methods to organise the code.
+- Mouse interactions to display information.
+
+For the final submission, I plan to visualise all 100 observations and develop a date-and-time timeline to explore patterns in my phone usage.
+
+I will also continue improving the presentation and interactivity of the visualisation.
